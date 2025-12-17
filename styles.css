@@ -1,0 +1,84 @@
+/* Установим базовые шрифты и уберем отступы */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e0f2f1; /* Светлый, мятный цвет текста */
+
+    /* НОВЫЕ ПАРАМЕТРЫ ДЛЯ ФОНОВОЙ ФОТОГРАФИИ: */
+    background-image: url('bg_photo.jpg'); /* Имя вашего файла! */
+    background-size: cover; /* Растягиваем фото на весь экран */
+    background-attachment: fixed; /* Фиксируем, чтобы фото не прокручивалось */
+    background-position: center center; /* Центрируем фото */
+    filter: brightness(0.7); /* Немного затемняем, чтобы текст был виден */
+    min-height: 100vh; /* Убедимся, что фон занимает весь экран */
+}
+
+/* Стили для основного контента, который ПОВЕРХ фона */
+.content {
+    position: relative;
+    z-index: 1; /* Поверх фото */
+    padding: 50px 20px;
+    text-align: center;
+    /* Делаем полупрозрачный фон для лучшей читаемости текста */
+    background-color: rgba(4, 54, 73, 0.4); 
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 3em;
+    color: #b2ebf2; /* Более яркий мятный */
+    margin-bottom: 0.5em;
+}
+
+p {
+    font-size: 1.2em;
+    margin-bottom: 2em;
+}
+
+/* Стили для кнопки */
+#calm-button {
+    background-color: #26a69a; /* Приятный бирюзовый */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+#calm-button:hover {
+    background-color: #00897b; /* Немного темнее при наведении */
+    transform: translateY(-2px);
+}
+
+/* Стили для галереи (вашего "интерьера") */
+.gallery {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 5px solid #80deea; /* Нежная рамка */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.5s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05) rotate(2deg); /* Небольшая анимация при наведении */
+}
+
+/* Стили для сообщения */
+#message-area {
+    margin-top: 20px;
+    font-size: 1.5em;
+    color: #ffcc80; /* Теплый, успокаивающий оранжевый */
+}
